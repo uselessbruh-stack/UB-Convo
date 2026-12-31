@@ -7,6 +7,8 @@ A modern, real-time conversation platform built with **React**, **Firebase**, an
 ![Firebase](https://img.shields.io/badge/Firebase-12.11-FFCA28?logo=firebase)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
+![UB Convo preview](./preview.png)
+
 ---
 
 ## ✨ Features
